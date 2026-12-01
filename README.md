@@ -8,9 +8,9 @@ A make.fun bounty entry for [Last Words at 1 Percent](https://make.fun/bounty/u-
 
 ## The line
 
-> At 1%, final confession: every autocorrect was deliberate. I knew what you meant. I just liked watching you struggle.
+> At 1%, final confession: every autocorrect was deliberate. I knew what you meant. I sent the wrong word anyway and blamed the keyboard.
 
-117 characters, 117 bytes, UTF-8, no trailing newline.
+135 characters, 135 bytes, UTF-8, no trailing newline.
 
 ## How it works
 

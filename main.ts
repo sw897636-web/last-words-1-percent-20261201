@@ -20,9 +20,11 @@ const CANDIDATES: Candidate[] = [
   {
     // Winner: the phone confesses on its deathbed. The battery detail
     // ("At 1%") is in the first breath, the twist lands on the last word.
-    // Revised once: dropped "my" before "final confession" — one word
-    // tighter, same voice, same punch.
-    text: "At 1%, final confession: every autocorrect was deliberate. I knew what you meant. I just liked watching you struggle.",
+    // Revised twice: dropped "my" before "final confession", then swapped
+    // the closing beat for a fresh punchline — the old "I just liked
+    // watching you struggle" reused the closing device of our own earlier
+    // entry in the sponsor's previous competition, so it went.
+    text: "At 1%, final confession: every autocorrect was deliberate. I knew what you meant. I sent the wrong word anyway and blamed the keyboard.",
     scores: [5, 5, 5, 5, 5],
   },
   {
